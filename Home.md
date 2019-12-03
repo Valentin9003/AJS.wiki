@@ -1,1 +1,1 @@
-Welcome to the AJS wiki!
+# **Welcome to the AJS wiki!**
